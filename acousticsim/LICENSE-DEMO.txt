@@ -1,4 +1,4 @@
-AcousticSim DEMO 1.0.1 - DEMO LICENCE AGREEMENT
+AcousticSim DEMO - DEMO LICENCE AGREEMENT
 
 Copyright (c) 2026 ToneOilDSP. All rights reserved.
 
