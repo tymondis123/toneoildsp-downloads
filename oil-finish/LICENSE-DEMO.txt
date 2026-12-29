@@ -7,9 +7,9 @@ the seller identified in the store terms at
 https://toneoildsp.com/policies/terms-of-service (contact: toneoil@toneoildsp.com; tax /
 registration number: not applicable - unregistered business activity in Poland)
 ("we", "us"), the owner of the demo version of Oil Finish (the "Demo"): the
-audio plugin, the standalone application, the graphics and the documentation. By
-installing or using the Demo you accept this licence. If you do not accept it,
-do not install or use the Demo.
+audio plugin, the graphics and the documentation. By installing or using the
+Demo you accept this licence. If you do not accept it, do not install or use the
+Demo.
 
 1. FREE TO TRY
    The Demo is free of charge. You may install and use it on any number of
